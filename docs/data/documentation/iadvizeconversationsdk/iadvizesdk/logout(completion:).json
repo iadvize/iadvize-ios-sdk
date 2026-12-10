@@ -19,7 +19,8 @@
   },
   "kind" : "symbol",
   "metadata" : {
-    "externalID" : "s:22IAdvizeConversationSDK0aC0C6logout10completionyyyScMYccSg_tF",
+    "extendedModule" : "IAdvizeConversationSDK",
+    "externalID" : "s:22IAdvizeConversationSDK0aC0C6logout10completionyyyYbScMYccSg_tF",
     "fragments" : [
       {
         "kind" : "keyword",

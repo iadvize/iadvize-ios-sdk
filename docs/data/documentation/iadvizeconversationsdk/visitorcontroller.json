@@ -1,4 +1,10 @@
 {
+  "abstract" : [
+    {
+      "text" : "The object that registers the visitor custom data.",
+      "type" : "text"
+    }
+  ],
   "hierarchy" : {
     "paths" : [
       [
@@ -65,6 +71,14 @@
               "text" : " "
             },
             {
+              "kind" : "attribute",
+              "text" : "nonisolated"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
               "kind" : "keyword",
               "text" : "class"
             },
@@ -80,6 +94,35 @@
         }
       ],
       "kind" : "declarations"
+    },
+    {
+      "content" : [
+        {
+          "anchor" : "overview",
+          "level" : 2,
+          "text" : "Overview",
+          "type" : "heading"
+        },
+        {
+          "inlineContent" : [
+            {
+              "text" : "Use the instance exposed by ",
+              "type" : "text"
+            },
+            {
+              "identifier" : "doc:\/\/com.iadvize.conversation.sdk\/documentation\/IAdvizeConversationSDK\/IAdvizeSDK\/visitorController",
+              "isActive" : true,
+              "type" : "reference"
+            },
+            {
+              "text" : ".",
+              "type" : "text"
+            }
+          ],
+          "type" : "paragraph"
+        }
+      ],
+      "kind" : "content"
     }
   ],
   "relationshipsSections" : [
@@ -98,7 +141,9 @@
         "doc:\/\/com.iadvize.conversation.sdk\/s28CustomDebugStringConvertibleP",
         "doc:\/\/com.iadvize.conversation.sdk\/s23CustomStringConvertibleP",
         "doc:\/\/com.iadvize.conversation.sdk\/SQ",
-        "doc:\/\/com.iadvize.conversation.sdk\/SH"
+        "doc:\/\/com.iadvize.conversation.sdk\/SH",
+        "doc:\/\/com.iadvize.conversation.sdk\/s8SendableP",
+        "doc:\/\/com.iadvize.conversation.sdk\/s16SendableMetatypeP"
       ],
       "kind" : "relationships",
       "title" : "Conforms To",
@@ -124,14 +169,6 @@
     }
   ],
   "topicSections" : [
-    {
-      "anchor" : "Initializers",
-      "generated" : true,
-      "identifiers" : [
-        "doc:\/\/com.iadvize.conversation.sdk\/documentation\/IAdvizeConversationSDK\/VisitorController\/init()"
-      ],
-      "title" : "Initializers"
-    },
     {
       "anchor" : "Instance-Methods",
       "generated" : true,
@@ -205,7 +242,19 @@
 },
 "doc://com.iadvize.conversation.sdk/documentation/IAdvizeConversationSDK/CustomData": {
   "abstract" : [
-
+    {
+      "text" : "The value of a visitor custom data, registered with ",
+      "type" : "text"
+    },
+    {
+      "identifier" : "doc:\/\/com.iadvize.conversation.sdk\/documentation\/IAdvizeConversationSDK\/VisitorController\/registerCustomData(customData:)",
+      "isActive" : true,
+      "type" : "reference"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
   ],
   "fragments" : [
     {
@@ -234,9 +283,49 @@
   "type" : "topic",
   "url" : "\/documentation\/iadvizeconversationsdk\/customdata"
 },
+"doc://com.iadvize.conversation.sdk/documentation/IAdvizeConversationSDK/IAdvizeSDK/visitorController": {
+  "abstract" : [
+    {
+      "text" : "An object that allows to register visitor custom data.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "visitorController"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "c:@M@IAdvizeConversationSDK@objc(cs)VisitorController",
+      "text" : "VisitorController"
+    }
+  ],
+  "identifier" : "doc:\/\/com.iadvize.conversation.sdk\/documentation\/IAdvizeConversationSDK\/IAdvizeSDK\/visitorController",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "visitorController",
+  "type" : "topic",
+  "url" : "\/documentation\/iadvizeconversationsdk\/iadvizesdk\/visitorcontroller"
+},
 "doc://com.iadvize.conversation.sdk/documentation/IAdvizeConversationSDK/VisitorController": {
   "abstract" : [
-
+    {
+      "text" : "The object that registers the visitor custom data.",
+      "type" : "text"
+    }
   ],
   "fragments" : [
     {
@@ -265,52 +354,10 @@
   "type" : "topic",
   "url" : "\/documentation\/iadvizeconversationsdk\/visitorcontroller"
 },
-"doc://com.iadvize.conversation.sdk/documentation/IAdvizeConversationSDK/VisitorController/init()": {
-  "abstract" : [
-    {
-      "text" : "Preserve the parameterless public initializer previously inherited from ",
-      "type" : "text"
-    },
-    {
-      "code" : "NSObject",
-      "type" : "codeVoice"
-    },
-    {
-      "text" : ".",
-      "type" : "text"
-    }
-  ],
-  "fragments" : [
-    {
-      "kind" : "identifier",
-      "text" : "init"
-    },
-    {
-      "kind" : "text",
-      "text" : "()"
-    }
-  ],
-  "identifier" : "doc:\/\/com.iadvize.conversation.sdk\/documentation\/IAdvizeConversationSDK\/VisitorController\/init()",
-  "kind" : "symbol",
-  "navigatorTitle" : [
-    {
-      "kind" : "text",
-      "text" : "- "
-    },
-    {
-      "kind" : "identifier",
-      "text" : "init"
-    }
-  ],
-  "role" : "symbol",
-  "title" : "init()",
-  "type" : "topic",
-  "url" : "\/documentation\/iadvizeconversationsdk\/visitorcontroller\/init()"
-},
 "doc://com.iadvize.conversation.sdk/documentation/IAdvizeConversationSDK/VisitorController/registerCustomData(customData:)": {
   "abstract" : [
     {
-      "text" : "Send a list of Visitor Custom Data.",
+      "text" : "Register custom data for the conversation of the visitor.",
       "type" : "text"
     }
   ],
@@ -380,7 +427,7 @@
 "doc://com.iadvize.conversation.sdk/documentation/IAdvizeConversationSDK/VisitorController/registerCustomData(customData:completion:)": {
   "abstract" : [
     {
-      "text" : "Send a list of Visitor Custom Data.",
+      "text" : "Register custom data for the conversation of the visitor.",
       "type" : "text"
     }
   ],
@@ -480,6 +527,11 @@
   "title" : "ObjectiveC.NSObjectProtocol",
   "type" : "unresolvable"
 },
+"doc://com.iadvize.conversation.sdk/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/com.iadvize.conversation.sdk\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
 "doc://com.iadvize.conversation.sdk/s23CustomStringConvertibleP": {
   "identifier" : "doc:\/\/com.iadvize.conversation.sdk\/s23CustomStringConvertibleP",
   "title" : "Swift.CustomStringConvertible",
@@ -493,6 +545,11 @@
 "doc://com.iadvize.conversation.sdk/s7CVarArgP": {
   "identifier" : "doc:\/\/com.iadvize.conversation.sdk\/s7CVarArgP",
   "title" : "Swift.CVarArg",
+  "type" : "unresolvable"
+},
+"doc://com.iadvize.conversation.sdk/s8SendableP": {
+  "identifier" : "doc:\/\/com.iadvize.conversation.sdk\/s8SendableP",
+  "title" : "Swift.Sendable",
   "type" : "unresolvable"
 }
 }, 
@@ -547,16 +604,7 @@
       {
         "op" : "replace",
         "path" : "\/topicSections",
-        "value" : [
-          {
-            "anchor" : "Instance-Methods",
-            "generated" : true,
-            "identifiers" : [
-              "doc:\/\/com.iadvize.conversation.sdk\/documentation\/IAdvizeConversationSDK\/VisitorController\/init()"
-            ],
-            "title" : "Instance Methods"
-          }
-        ]
+        "value" : null
       },
       {
         "op" : "replace",
@@ -641,25 +689,6 @@
           {
             "kind" : "identifier",
             "text" : "VisitorController"
-          }
-        ]
-      },
-      {
-        "op" : "replace",
-        "path" : "\/references\/doc:~1~1com.iadvize.conversation.sdk~1documentation~1IAdvizeConversationSDK~1VisitorController~1init()\/title",
-        "value" : "init"
-      },
-      {
-        "op" : "replace",
-        "path" : "\/references\/doc:~1~1com.iadvize.conversation.sdk~1documentation~1IAdvizeConversationSDK~1VisitorController~1init()\/fragments",
-        "value" : [
-          {
-            "kind" : "text",
-            "text" : "- "
-          },
-          {
-            "kind" : "identifier",
-            "text" : "init"
           }
         ]
       }

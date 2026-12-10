@@ -71,6 +71,14 @@
               "text" : " "
             },
             {
+              "kind" : "attribute",
+              "text" : "nonisolated"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
               "kind" : "keyword",
               "text" : "class"
             },
@@ -104,7 +112,9 @@
         "doc:\/\/com.iadvize.conversation.sdk\/s28CustomDebugStringConvertibleP",
         "doc:\/\/com.iadvize.conversation.sdk\/s23CustomStringConvertibleP",
         "doc:\/\/com.iadvize.conversation.sdk\/SQ",
-        "doc:\/\/com.iadvize.conversation.sdk\/SH"
+        "doc:\/\/com.iadvize.conversation.sdk\/SH",
+        "doc:\/\/com.iadvize.conversation.sdk\/s8SendableP",
+        "doc:\/\/com.iadvize.conversation.sdk\/s16SendableMetatypeP"
       ],
       "kind" : "relationships",
       "title" : "Conforms To",
@@ -134,14 +144,6 @@
     }
   ],
   "topicSections" : [
-    {
-      "anchor" : "Initializers",
-      "generated" : true,
-      "identifiers" : [
-        "doc:\/\/com.iadvize.conversation.sdk\/documentation\/IAdvizeConversationSDK\/TargetingController\/init()"
-      ],
-      "title" : "Initializers"
-    },
     {
       "anchor" : "Instance-Properties",
       "generated" : true,
@@ -447,48 +449,6 @@
   "type" : "topic",
   "url" : "\/documentation\/iadvizeconversationsdk\/targetingcontroller\/delegate"
 },
-"doc://com.iadvize.conversation.sdk/documentation/IAdvizeConversationSDK/TargetingController/init()": {
-  "abstract" : [
-    {
-      "text" : "Preserve the parameterless public initializer previously inherited from ",
-      "type" : "text"
-    },
-    {
-      "code" : "NSObject",
-      "type" : "codeVoice"
-    },
-    {
-      "text" : ".",
-      "type" : "text"
-    }
-  ],
-  "fragments" : [
-    {
-      "kind" : "identifier",
-      "text" : "init"
-    },
-    {
-      "kind" : "text",
-      "text" : "()"
-    }
-  ],
-  "identifier" : "doc:\/\/com.iadvize.conversation.sdk\/documentation\/IAdvizeConversationSDK\/TargetingController\/init()",
-  "kind" : "symbol",
-  "navigatorTitle" : [
-    {
-      "kind" : "text",
-      "text" : "- "
-    },
-    {
-      "kind" : "identifier",
-      "text" : "init"
-    }
-  ],
-  "role" : "symbol",
-  "title" : "init()",
-  "type" : "topic",
-  "url" : "\/documentation\/iadvizeconversationsdk\/targetingcontroller\/init()"
-},
 "doc://com.iadvize.conversation.sdk/documentation/IAdvizeConversationSDK/TargetingController/isActiveTargetingRuleAvailable": {
   "abstract" : [
     {
@@ -696,6 +656,11 @@
   "title" : "ObjectiveC.NSObjectProtocol",
   "type" : "unresolvable"
 },
+"doc://com.iadvize.conversation.sdk/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/com.iadvize.conversation.sdk\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
 "doc://com.iadvize.conversation.sdk/s23CustomStringConvertibleP": {
   "identifier" : "doc:\/\/com.iadvize.conversation.sdk\/s23CustomStringConvertibleP",
   "title" : "Swift.CustomStringConvertible",
@@ -709,6 +674,11 @@
 "doc://com.iadvize.conversation.sdk/s7CVarArgP": {
   "identifier" : "doc:\/\/com.iadvize.conversation.sdk\/s7CVarArgP",
   "title" : "Swift.CVarArg",
+  "type" : "unresolvable"
+},
+"doc://com.iadvize.conversation.sdk/s8SendableP": {
+  "identifier" : "doc:\/\/com.iadvize.conversation.sdk\/s8SendableP",
+  "title" : "Swift.Sendable",
   "type" : "unresolvable"
 }
 }, 
@@ -763,16 +733,7 @@
       {
         "op" : "replace",
         "path" : "\/topicSections",
-        "value" : [
-          {
-            "anchor" : "Instance-Methods",
-            "generated" : true,
-            "identifiers" : [
-              "doc:\/\/com.iadvize.conversation.sdk\/documentation\/IAdvizeConversationSDK\/TargetingController\/init()"
-            ],
-            "title" : "Instance Methods"
-          }
-        ]
+        "value" : null
       },
       {
         "op" : "replace",
@@ -866,25 +827,6 @@
           {
             "kind" : "identifier",
             "text" : "TargetingController"
-          }
-        ]
-      },
-      {
-        "op" : "replace",
-        "path" : "\/references\/doc:~1~1com.iadvize.conversation.sdk~1documentation~1IAdvizeConversationSDK~1TargetingController~1init()\/title",
-        "value" : "init"
-      },
-      {
-        "op" : "replace",
-        "path" : "\/references\/doc:~1~1com.iadvize.conversation.sdk~1documentation~1IAdvizeConversationSDK~1TargetingController~1init()\/fragments",
-        "value" : [
-          {
-            "kind" : "text",
-            "text" : "- "
-          },
-          {
-            "kind" : "identifier",
-            "text" : "init"
           }
         ]
       },

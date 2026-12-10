@@ -71,6 +71,14 @@
               "text" : " "
             },
             {
+              "kind" : "attribute",
+              "text" : "nonisolated"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
               "kind" : "keyword",
               "text" : "class"
             },
@@ -104,7 +112,9 @@
         "doc:\/\/com.iadvize.conversation.sdk\/s28CustomDebugStringConvertibleP",
         "doc:\/\/com.iadvize.conversation.sdk\/s23CustomStringConvertibleP",
         "doc:\/\/com.iadvize.conversation.sdk\/SQ",
-        "doc:\/\/com.iadvize.conversation.sdk\/SH"
+        "doc:\/\/com.iadvize.conversation.sdk\/SH",
+        "doc:\/\/com.iadvize.conversation.sdk\/s8SendableP",
+        "doc:\/\/com.iadvize.conversation.sdk\/s16SendableMetatypeP"
       ],
       "kind" : "relationships",
       "title" : "Conforms To",
@@ -131,14 +141,6 @@
     }
   ],
   "topicSections" : [
-    {
-      "anchor" : "Initializers",
-      "generated" : true,
-      "identifiers" : [
-        "doc:\/\/com.iadvize.conversation.sdk\/documentation\/IAdvizeConversationSDK\/ChatboxController\/init()"
-      ],
-      "title" : "Initializers"
-    },
     {
       "anchor" : "Instance-Properties",
       "generated" : true,
@@ -461,48 +463,6 @@
   "type" : "topic",
   "url" : "\/documentation\/iadvizeconversationsdk\/chatboxcontroller\/dismisschatbox(animated:completion:)"
 },
-"doc://com.iadvize.conversation.sdk/documentation/IAdvizeConversationSDK/ChatboxController/init()": {
-  "abstract" : [
-    {
-      "text" : "Preserve the parameterless public initializer previously inherited from ",
-      "type" : "text"
-    },
-    {
-      "code" : "NSObject",
-      "type" : "codeVoice"
-    },
-    {
-      "text" : ".",
-      "type" : "text"
-    }
-  ],
-  "fragments" : [
-    {
-      "kind" : "identifier",
-      "text" : "init"
-    },
-    {
-      "kind" : "text",
-      "text" : "()"
-    }
-  ],
-  "identifier" : "doc:\/\/com.iadvize.conversation.sdk\/documentation\/IAdvizeConversationSDK\/ChatboxController\/init()",
-  "kind" : "symbol",
-  "navigatorTitle" : [
-    {
-      "kind" : "text",
-      "text" : "- "
-    },
-    {
-      "kind" : "identifier",
-      "text" : "init"
-    }
-  ],
-  "role" : "symbol",
-  "title" : "init()",
-  "type" : "topic",
-  "url" : "\/documentation\/iadvizeconversationsdk\/chatboxcontroller\/init()"
-},
 "doc://com.iadvize.conversation.sdk/documentation/IAdvizeConversationSDK/ChatboxController/isChatboxPresented()": {
   "abstract" : [
     {
@@ -713,15 +673,7 @@
 "doc://com.iadvize.conversation.sdk/documentation/IAdvizeConversationSDK/ChatboxController/setFloatingButtonPosition(leftMargin:bottomMargin:)": {
   "abstract" : [
     {
-      "text" : "Set the chat button (the default one) position. Use this method if you use the iAdvize",
-      "type" : "text"
-    },
-    {
-      "text" : " ",
-      "type" : "text"
-    },
-    {
-      "text" : "default chat button by setting the ",
+      "text" : "Set the position of the default chat button, displayed when ",
       "type" : "text"
     },
     {
@@ -729,7 +681,7 @@
       "type" : "codeVoice"
     },
     {
-      "text" : " to ",
+      "text" : " is ",
       "type" : "text"
     },
     {
@@ -927,6 +879,11 @@
   "title" : "ObjectiveC.NSObjectProtocol",
   "type" : "unresolvable"
 },
+"doc://com.iadvize.conversation.sdk/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/com.iadvize.conversation.sdk\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
 "doc://com.iadvize.conversation.sdk/s23CustomStringConvertibleP": {
   "identifier" : "doc:\/\/com.iadvize.conversation.sdk\/s23CustomStringConvertibleP",
   "title" : "Swift.CustomStringConvertible",
@@ -940,6 +897,11 @@
 "doc://com.iadvize.conversation.sdk/s7CVarArgP": {
   "identifier" : "doc:\/\/com.iadvize.conversation.sdk\/s7CVarArgP",
   "title" : "Swift.CVarArg",
+  "type" : "unresolvable"
+},
+"doc://com.iadvize.conversation.sdk/s8SendableP": {
+  "identifier" : "doc:\/\/com.iadvize.conversation.sdk\/s8SendableP",
+  "title" : "Swift.Sendable",
   "type" : "unresolvable"
 }
 }, 
@@ -994,16 +956,7 @@
       {
         "op" : "replace",
         "path" : "\/topicSections",
-        "value" : [
-          {
-            "anchor" : "Instance-Methods",
-            "generated" : true,
-            "identifiers" : [
-              "doc:\/\/com.iadvize.conversation.sdk\/documentation\/IAdvizeConversationSDK\/ChatboxController\/init()"
-            ],
-            "title" : "Instance Methods"
-          }
-        ]
+        "value" : null
       },
       {
         "op" : "replace",
@@ -1088,25 +1041,6 @@
           {
             "kind" : "identifier",
             "text" : "ChatboxController"
-          }
-        ]
-      },
-      {
-        "op" : "replace",
-        "path" : "\/references\/doc:~1~1com.iadvize.conversation.sdk~1documentation~1IAdvizeConversationSDK~1ChatboxController~1init()\/title",
-        "value" : "init"
-      },
-      {
-        "op" : "replace",
-        "path" : "\/references\/doc:~1~1com.iadvize.conversation.sdk~1documentation~1IAdvizeConversationSDK~1ChatboxController~1init()\/fragments",
-        "value" : [
-          {
-            "kind" : "text",
-            "text" : "- "
-          },
-          {
-            "kind" : "identifier",
-            "text" : "init"
           }
         ]
       }

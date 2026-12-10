@@ -1,3 +1,27 @@
+## 3.2.0 > 3.2.1
+
+*Nothing to report*
+
+## 3.2.0 > Unreleased
+
+### Swift Package Manager only
+
+The SDK is no longer published to CocoaPods: the CocoaPods trunk is now [read-only](https://blog.cocoapods.org/CocoaPods-Specs-Repo/). Versions up to 3.2.0 stay available on CocoaPods, but newer versions are only distributed through Swift Package Manager.
+
+If you integrate the SDK with CocoaPods, remove `pod 'iAdvize'` from your `Podfile`, run `pod install`, then add the SDK as a Swift package from Xcode:
+
+- `File > Add Package Dependencies…`
+- Enter `https://github.com/iadvize/iadvize-ios-sdk` in the search bar
+- Select the version you want to use
+- `Add Package`, then add the `IAdvizeConversationSDK` library to your app target
+
+### Other changes
+
+- The public `init()` of the controllers is removed: `ChatboxController`, `ConversationController`, `NotificationController`, `TargetingController`, `TransactionController` and `VisitorController`. They were not meant to be called: a controller created this way was not connected to the SDK and always behaved as if the SDK were not activated. Use the controllers exposed by `IAdvizeSDK.shared` instead, such as `IAdvizeSDK.shared.chatboxController`.
+- `JWEProvider` is now isolated to the main actor (`@MainActor @preconcurrency`), and the SDK calls `provideJWE()` and `willRequestJWE(completion:)` from the main thread. Do not block the main thread in them: fetch the JWE asynchronously.
+  - In the Swift 5 language mode, a type that declares the `JWEProvider` conformance in its own declaration is now inferred to be isolated to the main actor. If you create or use it outside of the main actor, the compiler warns you. To keep it nonisolated, declare it `nonisolated` (`nonisolated final class MyProvider: JWEProvider`).
+  - A type that is already isolated to the main actor, or that is used in the Swift 6 language mode, needs no change.
+
 ## 3.1.1 > 3.2.0
 
 - Optional: add support for the "Add to cart" button in conversation. Check the [documentation](https://docs.iadvize.dev/technologies/web-and-mobile-sdk/mobile-sdk/jonchee#displaying-the-add-to-cart-button).

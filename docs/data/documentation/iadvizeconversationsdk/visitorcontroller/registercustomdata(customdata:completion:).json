@@ -1,7 +1,7 @@
 {
   "abstract" : [
     {
-      "text" : "Send a list of Visitor Custom Data.",
+      "text" : "Register custom data for the conversation of the visitor.",
       "type" : "text"
     }
   ],
@@ -19,7 +19,7 @@
   },
   "kind" : "symbol",
   "metadata" : {
-    "externalID" : "s:22IAdvizeConversationSDK17VisitorControllerC18registerCustomData06customH010completionySDySSAA0gH0OG_ySbScMYccSgtF",
+    "externalID" : "s:22IAdvizeConversationSDK17VisitorControllerC18registerCustomData06customH010completionySDySSAA0gH0OG_ySbYbScMYccSgtF",
     "fragments" : [
       {
         "kind" : "keyword",
@@ -213,7 +213,7 @@
             {
               "inlineContent" : [
                 {
-                  "text" : "Map which contains the list of value key.",
+                  "text" : "The custom data, by key. It must not be empty, and its integers must fit in 32 bits.",
                   "type" : "text"
                 }
               ],
@@ -227,7 +227,15 @@
             {
               "inlineContent" : [
                 {
-                  "text" : "The block to execute when after the custom data have been sent. It is always executed on",
+                  "text" : "Called on the main thread when the registration is over. It receives ",
+                  "type" : "text"
+                },
+                {
+                  "code" : "true",
+                  "type" : "codeVoice"
+                },
+                {
+                  "text" : " if the custom data",
                   "type" : "text"
                 },
                 {
@@ -235,7 +243,39 @@
                   "type" : "text"
                 },
                 {
-                  "text" : "the main thread.",
+                  "text" : "was sent or waits for the next conversation, and ",
+                  "type" : "text"
+                },
+                {
+                  "code" : "false",
+                  "type" : "codeVoice"
+                },
+                {
+                  "text" : " if the SDK is not activated, if ",
+                  "type" : "text"
+                },
+                {
+                  "code" : "customData",
+                  "type" : "codeVoice"
+                },
+                {
+                  "text" : " is",
+                  "type" : "text"
+                },
+                {
+                  "text" : " ",
+                  "type" : "text"
+                },
+                {
+                  "text" : "empty or has an integer out of range, or if the custom data could not be sent to the ongoing conversation.",
+                  "type" : "text"
+                },
+                {
+                  "text" : " ",
+                  "type" : "text"
+                },
+                {
+                  "text" : "In this last case, the custom data keeps waiting to be sent.",
                   "type" : "text"
                 }
               ],
@@ -257,7 +297,16 @@
         {
           "inlineContent" : [
             {
-              "text" : "A visitor custom data is a key value pair linked to a visitor and whose valorization",
+              "text" : "Custom data is a set of key-value pairs that your app attaches to the conversation of the visitor.",
+              "type" : "text"
+            }
+          ],
+          "type" : "paragraph"
+        },
+        {
+          "inlineContent" : [
+            {
+              "text" : "The custom data is added to the custom data waiting to be sent, where a key already waiting takes the new value.",
               "type" : "text"
             },
             {
@@ -265,7 +314,24 @@
               "type" : "text"
             },
             {
-              "text" : "is at the initiative of the integrator.",
+              "text" : "All the custom data waiting is sent to the ongoing conversation, if any, or when the next conversation starts.",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "It is only kept in memory until it is sent: killing the app or calling ",
+              "type" : "text"
+            },
+            {
+              "identifier" : "doc:\/\/com.iadvize.conversation.sdk\/documentation\/IAdvizeConversationSDK\/IAdvizeSDK\/logout()",
+              "isActive" : true,
+              "type" : "reference"
+            },
+            {
+              "text" : " discards it.",
               "type" : "text"
             }
           ],
@@ -326,7 +392,19 @@
 },
 "doc://com.iadvize.conversation.sdk/documentation/IAdvizeConversationSDK/CustomData": {
   "abstract" : [
-
+    {
+      "text" : "The value of a visitor custom data, registered with ",
+      "type" : "text"
+    },
+    {
+      "identifier" : "doc:\/\/com.iadvize.conversation.sdk\/documentation\/IAdvizeConversationSDK\/VisitorController\/registerCustomData(customData:)",
+      "isActive" : true,
+      "type" : "reference"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
   ],
   "fragments" : [
     {
@@ -355,9 +433,48 @@
   "type" : "topic",
   "url" : "\/documentation\/iadvizeconversationsdk\/customdata"
 },
+"doc://com.iadvize.conversation.sdk/documentation/IAdvizeConversationSDK/IAdvizeSDK/logout()": {
+  "abstract" : [
+    {
+      "text" : "Logout the visitor from the iAdvize SDK.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "logout"
+    },
+    {
+      "kind" : "text",
+      "text" : "() "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    }
+  ],
+  "identifier" : "doc:\/\/com.iadvize.conversation.sdk\/documentation\/IAdvizeConversationSDK\/IAdvizeSDK\/logout()",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "logout()",
+  "type" : "topic",
+  "url" : "\/documentation\/iadvizeconversationsdk\/iadvizesdk\/logout()"
+},
 "doc://com.iadvize.conversation.sdk/documentation/IAdvizeConversationSDK/VisitorController": {
   "abstract" : [
-
+    {
+      "text" : "The object that registers the visitor custom data.",
+      "type" : "text"
+    }
   ],
   "fragments" : [
     {
@@ -386,10 +503,80 @@
   "type" : "topic",
   "url" : "\/documentation\/iadvizeconversationsdk\/visitorcontroller"
 },
+"doc://com.iadvize.conversation.sdk/documentation/IAdvizeConversationSDK/VisitorController/registerCustomData(customData:)": {
+  "abstract" : [
+    {
+      "text" : "Register custom data for the conversation of the visitor.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "registerCustomData"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "customData"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : " : "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:22IAdvizeConversationSDK10CustomDataO",
+      "text" : "CustomData"
+    },
+    {
+      "kind" : "text",
+      "text" : "]) "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    }
+  ],
+  "identifier" : "doc:\/\/com.iadvize.conversation.sdk\/documentation\/IAdvizeConversationSDK\/VisitorController\/registerCustomData(customData:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "registerCustomData(customData:)",
+  "type" : "topic",
+  "url" : "\/documentation\/iadvizeconversationsdk\/visitorcontroller\/registercustomdata(customdata:)"
+},
 "doc://com.iadvize.conversation.sdk/documentation/IAdvizeConversationSDK/VisitorController/registerCustomData(customData:completion:)": {
   "abstract" : [
     {
-      "text" : "Send a list of Visitor Custom Data.",
+      "text" : "Register custom data for the conversation of the visitor.",
       "type" : "text"
     }
   ],

@@ -1,7 +1,15 @@
 {
   "abstract" : [
     {
-      "text" : "An object that allows to configure and monitor the targeting process.",
+      "text" : "An object that controls the targeting process, i.e. the workflow leading to the display or not of the chat",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "button.",
       "type" : "text"
     }
   ],
@@ -23,7 +31,7 @@
     "fragments" : [
       {
         "kind" : "keyword",
-        "text" : "var"
+        "text" : "let"
       },
       {
         "kind" : "text",
@@ -68,15 +76,7 @@
           "tokens" : [
             {
               "kind" : "keyword",
-              "text" : "lazy"
-            },
-            {
-              "kind" : "text",
-              "text" : " "
-            },
-            {
-              "kind" : "keyword",
-              "text" : "var"
+              "text" : "let"
             },
             {
               "kind" : "text",
@@ -95,26 +95,6 @@
               "kind" : "typeIdentifier",
               "preciseIdentifier" : "c:@M@IAdvizeConversationSDK@objc(cs)TargetingController",
               "text" : "TargetingController"
-            },
-            {
-              "kind" : "text",
-              "text" : " { "
-            },
-            {
-              "kind" : "keyword",
-              "text" : "get"
-            },
-            {
-              "kind" : "text",
-              "text" : " "
-            },
-            {
-              "kind" : "keyword",
-              "text" : "set"
-            },
-            {
-              "kind" : "text",
-              "text" : " }"
             }
           ]
         }
@@ -208,14 +188,22 @@
 "doc://com.iadvize.conversation.sdk/documentation/IAdvizeConversationSDK/IAdvizeSDK/targetingController": {
   "abstract" : [
     {
-      "text" : "An object that allows to configure and monitor the targeting process.",
+      "text" : "An object that controls the targeting process, i.e. the workflow leading to the display or not of the chat",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "button.",
       "type" : "text"
     }
   ],
   "fragments" : [
     {
       "kind" : "keyword",
-      "text" : "var"
+      "text" : "let"
     },
     {
       "kind" : "text",

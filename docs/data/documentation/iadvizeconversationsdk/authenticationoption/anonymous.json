@@ -85,15 +85,7 @@
         {
           "inlineContent" : [
             {
-              "text" : "The visitor can retrieve their conversations on the same device until they are logout",
-              "type" : "text"
-            },
-            {
-              "text" : " ",
-              "type" : "text"
-            },
-            {
-              "text" : "or when the app is deleted from the device.",
+              "text" : "The visitor can retrieve their conversations on the same device until the app is deleted from the device.",
               "type" : "text"
             }
           ],

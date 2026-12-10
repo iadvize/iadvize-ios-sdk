@@ -5,11 +5,19 @@
       "type" : "text"
     },
     {
-      "code" : "activate(projectId:authenticationOption:gdprOption:completion:)",
+      "code" : "activate(projectId:authenticationOption:gdprOption:)",
       "type" : "codeVoice"
     },
     {
-      "text" : " first.",
+      "text" : " and wait for it to",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "succeed.",
       "type" : "text"
     }
   ],
@@ -189,11 +197,19 @@
       "type" : "text"
     },
     {
-      "code" : "activate(projectId:authenticationOption:gdprOption:completion:)",
+      "code" : "activate(projectId:authenticationOption:gdprOption:)",
       "type" : "codeVoice"
     },
     {
-      "text" : " first.",
+      "text" : " and wait for it to",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "succeed.",
       "type" : "text"
     }
   ],

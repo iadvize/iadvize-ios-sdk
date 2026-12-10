@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "IAdvizeConversationSDK",
-            url: "https://github.com/iadvize/iadvize-ios-sdk/releases/download/3.2.0/IAdvizeSDK.zip",
-            checksum: "511e3d6d6f4d639e634a5a12d6f77bec6ecfdb2b4a64febd235251e233cd0d55"
+            url: "https://github.com/iadvize/iadvize-ios-sdk/releases/download/3.2.1/IAdvizeSDK.zip",
+            checksum: "c8670fda4051caabdccfb0fdd0a9d80b0c2fa3cf760ce68aaa871523255a15d4"
         )
     ]
 )

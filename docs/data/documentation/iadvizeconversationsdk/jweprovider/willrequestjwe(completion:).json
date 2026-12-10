@@ -132,6 +132,19 @@
           ],
           "tokens" : [
             {
+              "kind" : "attribute",
+              "text" : "@"
+            },
+            {
+              "kind" : "attribute",
+              "preciseIdentifier" : "s:ScM",
+              "text" : "MainActor"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
               "kind" : "keyword",
               "text" : "func"
             },
@@ -345,7 +358,10 @@
 },
 "doc://com.iadvize.conversation.sdk/documentation/IAdvizeConversationSDK/JWE": {
   "abstract" : [
-
+    {
+      "text" : "A JWE (encrypted JWT) identifying the visitor in secured authentication.",
+      "type" : "text"
+    }
   ],
   "fragments" : [
     {
@@ -376,7 +392,10 @@
 },
 "doc://com.iadvize.conversation.sdk/documentation/IAdvizeConversationSDK/JWEProvider": {
   "abstract" : [
-
+    {
+      "text" : "An object that provides the JWE identifying the visitor when the SDK uses secured authentication.",
+      "type" : "text"
+    }
   ],
   "fragments" : [
     {
@@ -566,7 +585,7 @@
       "type" : "reference"
     },
     {
-      "text" : ". It is never called by the SDK,",
+      "text" : ". It is never called by the SDK, which",
       "type" : "text"
     },
     {
@@ -574,7 +593,7 @@
       "type" : "text"
     },
     {
-      "text" : "which always goes through ",
+      "text" : "always goes through ",
       "type" : "text"
     },
     {

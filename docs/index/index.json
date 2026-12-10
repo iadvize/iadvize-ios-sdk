@@ -17,7 +17,7 @@
                 "type" : "groupMarker"
               },
               {
-                "path" : "\/documentation\/iadvizeconversationsdk\/iadvizesdk\/init",
+                "path" : "\/documentation\/iadvizeconversationsdk\/iadvizesdk\/init()",
                 "title" : "- init",
                 "type" : "method"
               }
@@ -40,17 +40,6 @@
             "type" : "groupMarker"
           },
           {
-            "children" : [
-              {
-                "title" : "Instance Methods",
-                "type" : "groupMarker"
-              },
-              {
-                "path" : "\/documentation\/iadvizeconversationsdk\/conversationcontroller\/init()",
-                "title" : "- init",
-                "type" : "method"
-              }
-            ],
             "path" : "\/documentation\/iadvizeconversationsdk\/conversationcontroller",
             "title" : "ConversationController",
             "type" : "class"
@@ -65,17 +54,6 @@
             "type" : "groupMarker"
           },
           {
-            "children" : [
-              {
-                "title" : "Instance Methods",
-                "type" : "groupMarker"
-              },
-              {
-                "path" : "\/documentation\/iadvizeconversationsdk\/targetingcontroller\/init()",
-                "title" : "- init",
-                "type" : "method"
-              }
-            ],
             "path" : "\/documentation\/iadvizeconversationsdk\/targetingcontroller",
             "title" : "TargetingController",
             "type" : "class"
@@ -90,17 +68,6 @@
             "type" : "groupMarker"
           },
           {
-            "children" : [
-              {
-                "title" : "Instance Methods",
-                "type" : "groupMarker"
-              },
-              {
-                "path" : "\/documentation\/iadvizeconversationsdk\/chatboxcontroller\/init()",
-                "title" : "- init",
-                "type" : "method"
-              }
-            ],
             "path" : "\/documentation\/iadvizeconversationsdk\/chatboxcontroller",
             "title" : "ChatboxController",
             "type" : "class"
@@ -110,17 +77,6 @@
             "type" : "groupMarker"
           },
           {
-            "children" : [
-              {
-                "title" : "Instance Methods",
-                "type" : "groupMarker"
-              },
-              {
-                "path" : "\/documentation\/iadvizeconversationsdk\/notificationcontroller\/init()",
-                "title" : "- init",
-                "type" : "method"
-              }
-            ],
             "path" : "\/documentation\/iadvizeconversationsdk\/notificationcontroller",
             "title" : "NotificationController",
             "type" : "class"
@@ -130,17 +86,6 @@
             "type" : "groupMarker"
           },
           {
-            "children" : [
-              {
-                "title" : "Instance Methods",
-                "type" : "groupMarker"
-              },
-              {
-                "path" : "\/documentation\/iadvizeconversationsdk\/transactioncontroller\/init()",
-                "title" : "- init",
-                "type" : "method"
-              }
-            ],
             "path" : "\/documentation\/iadvizeconversationsdk\/transactioncontroller",
             "title" : "TransactionController",
             "type" : "class"
@@ -166,17 +111,6 @@
             "type" : "groupMarker"
           },
           {
-            "children" : [
-              {
-                "title" : "Instance Methods",
-                "type" : "groupMarker"
-              },
-              {
-                "path" : "\/documentation\/iadvizeconversationsdk\/visitorcontroller\/init()",
-                "title" : "- init",
-                "type" : "method"
-              }
-            ],
             "path" : "\/documentation\/iadvizeconversationsdk\/visitorcontroller",
             "title" : "VisitorController",
             "type" : "class"
@@ -211,6 +145,15 @@
           {
             "children" : [
               {
+                "title" : "Initializers",
+                "type" : "groupMarker"
+              },
+              {
+                "path" : "\/documentation\/iadvizeconversationsdk\/iadvizesdk\/init()",
+                "title" : "init()",
+                "type" : "init"
+              },
+              {
                 "title" : "Instance Properties",
                 "type" : "groupMarker"
               },
@@ -221,12 +164,12 @@
               },
               {
                 "path" : "\/documentation\/iadvizeconversationsdk\/iadvizesdk\/chatboxcontroller",
-                "title" : "var chatboxController: ChatboxController",
+                "title" : "let chatboxController: ChatboxController",
                 "type" : "property"
               },
               {
                 "path" : "\/documentation\/iadvizeconversationsdk\/iadvizesdk\/conversationcontroller",
-                "title" : "var conversationController: ConversationController",
+                "title" : "let conversationController: ConversationController",
                 "type" : "property"
               },
               {
@@ -236,22 +179,22 @@
               },
               {
                 "path" : "\/documentation\/iadvizeconversationsdk\/iadvizesdk\/notificationcontroller",
-                "title" : "var notificationController: NotificationController",
+                "title" : "let notificationController: NotificationController",
                 "type" : "property"
               },
               {
                 "path" : "\/documentation\/iadvizeconversationsdk\/iadvizesdk\/targetingcontroller",
-                "title" : "var targetingController: TargetingController",
+                "title" : "let targetingController: TargetingController",
                 "type" : "property"
               },
               {
                 "path" : "\/documentation\/iadvizeconversationsdk\/iadvizesdk\/transactioncontroller",
-                "title" : "var transactionController: TransactionController",
+                "title" : "let transactionController: TransactionController",
                 "type" : "property"
               },
               {
                 "path" : "\/documentation\/iadvizeconversationsdk\/iadvizesdk\/visitorcontroller",
-                "title" : "var visitorController: VisitorController",
+                "title" : "let visitorController: VisitorController",
                 "type" : "property"
               },
               {
@@ -740,15 +683,6 @@
           {
             "children" : [
               {
-                "title" : "Initializers",
-                "type" : "groupMarker"
-              },
-              {
-                "path" : "\/documentation\/iadvizeconversationsdk\/conversationcontroller\/init()",
-                "title" : "init()",
-                "type" : "init"
-              },
-              {
                 "title" : "Instance Properties",
                 "type" : "groupMarker"
               },
@@ -857,15 +791,6 @@
           },
           {
             "children" : [
-              {
-                "title" : "Initializers",
-                "type" : "groupMarker"
-              },
-              {
-                "path" : "\/documentation\/iadvizeconversationsdk\/targetingcontroller\/init()",
-                "title" : "init()",
-                "type" : "init"
-              },
               {
                 "title" : "Instance Properties",
                 "type" : "groupMarker"
@@ -2133,15 +2058,6 @@
           {
             "children" : [
               {
-                "title" : "Initializers",
-                "type" : "groupMarker"
-              },
-              {
-                "path" : "\/documentation\/iadvizeconversationsdk\/chatboxcontroller\/init()",
-                "title" : "init()",
-                "type" : "init"
-              },
-              {
                 "title" : "Instance Properties",
                 "type" : "groupMarker"
               },
@@ -2206,11 +2122,33 @@
                 "type" : "groupMarker"
               },
               {
+                "children" : [
+                  {
+                    "title" : "ChatboxControllerDelegate Implementations",
+                    "type" : "groupMarker"
+                  },
+                  {
+                    "path" : "\/documentation\/iadvizeconversationsdk\/chatboxcontrollerdelegate\/chatboxdidclose()-8zxjh",
+                    "title" : "func chatboxDidClose()",
+                    "type" : "method"
+                  }
+                ],
                 "path" : "\/documentation\/iadvizeconversationsdk\/chatboxcontrollerdelegate\/chatboxdidclose()",
                 "title" : "func chatboxDidClose()",
                 "type" : "method"
               },
               {
+                "children" : [
+                  {
+                    "title" : "ChatboxControllerDelegate Implementations",
+                    "type" : "groupMarker"
+                  },
+                  {
+                    "path" : "\/documentation\/iadvizeconversationsdk\/chatboxcontrollerdelegate\/chatboxdidopen()-7w2ye",
+                    "title" : "func chatboxDidOpen()",
+                    "type" : "method"
+                  }
+                ],
                 "path" : "\/documentation\/iadvizeconversationsdk\/chatboxcontrollerdelegate\/chatboxdidopen()",
                 "title" : "func chatboxDidOpen()",
                 "type" : "method"
@@ -2306,15 +2244,6 @@
           },
           {
             "children" : [
-              {
-                "title" : "Initializers",
-                "type" : "groupMarker"
-              },
-              {
-                "path" : "\/documentation\/iadvizeconversationsdk\/notificationcontroller\/init()",
-                "title" : "init()",
-                "type" : "init"
-              },
               {
                 "title" : "Instance Methods",
                 "type" : "groupMarker"
@@ -2454,15 +2383,6 @@
           },
           {
             "children" : [
-              {
-                "title" : "Initializers",
-                "type" : "groupMarker"
-              },
-              {
-                "path" : "\/documentation\/iadvizeconversationsdk\/transactioncontroller\/init()",
-                "title" : "init()",
-                "type" : "init"
-              },
               {
                 "title" : "Instance Methods",
                 "type" : "groupMarker"
@@ -3800,15 +3720,6 @@
           },
           {
             "children" : [
-              {
-                "title" : "Initializers",
-                "type" : "groupMarker"
-              },
-              {
-                "path" : "\/documentation\/iadvizeconversationsdk\/visitorcontroller\/init()",
-                "title" : "init()",
-                "type" : "init"
-              },
               {
                 "title" : "Instance Methods",
                 "type" : "groupMarker"

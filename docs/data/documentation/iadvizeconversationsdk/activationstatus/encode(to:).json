@@ -244,7 +244,19 @@
 },
 "doc://com.iadvize.conversation.sdk/documentation/IAdvizeConversationSDK/ActivationStatus": {
   "abstract" : [
-
+    {
+      "text" : "The activation status of the SDK, read from ",
+      "type" : "text"
+    },
+    {
+      "identifier" : "doc:\/\/com.iadvize.conversation.sdk\/documentation\/IAdvizeConversationSDK\/IAdvizeSDK\/activationStatus",
+      "isActive" : true,
+      "type" : "reference"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
   ],
   "fragments" : [
     {
@@ -370,6 +382,43 @@
   "title" : "encode(to:)",
   "type" : "topic",
   "url" : "\/documentation\/iadvizeconversationsdk\/activationstatus\/encode(to:)"
+},
+"doc://com.iadvize.conversation.sdk/documentation/IAdvizeConversationSDK/IAdvizeSDK/activationStatus": {
+  "abstract" : [
+    {
+      "text" : "The activation status of the SDK.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "activationStatus"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:22IAdvizeConversationSDK16ActivationStatusO",
+      "text" : "ActivationStatus"
+    }
+  ],
+  "identifier" : "doc:\/\/com.iadvize.conversation.sdk\/documentation\/IAdvizeConversationSDK\/IAdvizeSDK\/activationStatus",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "activationStatus",
+  "type" : "topic",
+  "url" : "\/documentation\/iadvizeconversationsdk\/iadvizesdk\/activationstatus"
 }
 }
 }

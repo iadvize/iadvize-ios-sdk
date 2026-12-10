@@ -5,6 +5,15 @@
       "type" : "text"
     }
   ],
+  "defaultImplementationsSections" : [
+    {
+      "anchor" : "ChatboxControllerDelegate-Implementations",
+      "identifiers" : [
+        "doc:\/\/com.iadvize.conversation.sdk\/documentation\/IAdvizeConversationSDK\/ChatboxControllerDelegate\/chatboxDidClose()-8zxjh"
+      ],
+      "title" : "ChatboxControllerDelegate Implementations"
+    }
+  ],
   "hierarchy" : {
     "paths" : [
       [
@@ -107,7 +116,7 @@
         {
           "inlineContent" : [
             {
-              "text" : "This method is always called on the main thread.",
+              "text" : "This method is always called on the main thread. Implementing it is optional: it does nothing by default.",
               "type" : "text"
             }
           ],
@@ -204,6 +213,7 @@
       "type" : "text"
     }
   ],
+  "defaultImplementations" : 1,
   "fragments" : [
     {
       "kind" : "keyword",
@@ -229,6 +239,35 @@
   "title" : "chatboxDidClose()",
   "type" : "topic",
   "url" : "\/documentation\/iadvizeconversationsdk\/chatboxcontrollerdelegate\/chatboxdidclose()"
+},
+"doc://com.iadvize.conversation.sdk/documentation/IAdvizeConversationSDK/ChatboxControllerDelegate/chatboxDidClose()-8zxjh": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "chatboxDidClose"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/com.iadvize.conversation.sdk\/documentation\/IAdvizeConversationSDK\/ChatboxControllerDelegate\/chatboxDidClose()-8zxjh",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "chatboxDidClose()",
+  "type" : "topic",
+  "url" : "\/documentation\/iadvizeconversationsdk\/chatboxcontrollerdelegate\/chatboxdidclose()-8zxjh"
 }
 }
 }

@@ -19,7 +19,8 @@
   },
   "kind" : "symbol",
   "metadata" : {
-    "externalID" : "s:22IAdvizeConversationSDK0aC0C8activate9projectId20authenticationOption04gdprH010completionySi_AA014AuthenticationH0OAA10GDPROptionOySbScMYccSgtF",
+    "extendedModule" : "IAdvizeConversationSDK",
+    "externalID" : "s:22IAdvizeConversationSDK0aC0C8activate9projectId20authenticationOption04gdprH010completionySi_AA014AuthenticationH0OAA10GDPROptionOySbYbScMYccSgtF",
     "fragments" : [
       {
         "kind" : "keyword",

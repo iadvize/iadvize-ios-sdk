@@ -64,6 +64,14 @@
           ],
           "tokens" : [
             {
+              "kind" : "attribute",
+              "text" : "nonisolated"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
               "kind" : "keyword",
               "text" : "enum"
             },
@@ -471,7 +479,10 @@
 },
 "doc://com.iadvize.conversation.sdk/documentation/IAdvizeConversationSDK/Logger/LogLevel/allCases": {
   "abstract" : [
-
+    {
+      "text" : "Mutable for historical reasons, and not protected (Q-11).",
+      "type" : "text"
+    }
   ],
   "fragments" : [
     {

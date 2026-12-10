@@ -106,6 +106,26 @@
               "kind" : "typeIdentifier",
               "preciseIdentifier" : "s:22IAdvizeConversationSDK6LoggerC8LogLevelO",
               "text" : "LogLevel"
+            },
+            {
+              "kind" : "text",
+              "text" : " { "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "get"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "set"
+            },
+            {
+              "kind" : "text",
+              "text" : " }"
             }
           ]
         }

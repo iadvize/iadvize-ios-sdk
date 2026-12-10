@@ -1,3 +1,24 @@
+# 3.2.1 (Jonchée)
+
+### Release date 2026/12/08
+
+**Features**
+
+- **AI disclosure**. While the respondent is a bot, the conversation footer shows "You're chatting with an AI" (EU AI Act compliance).
+- **Unread messages**.
+  - The chat button badge shows how many respondent messages arrived while the chatbox was closed.
+  - When the chatbox opens, a divider sits above the first unread message, and the conversation scrolls to it.
+
+**Bug fixes**
+
+- Fix various potential data races and thread safety issues.
+
+**Other**
+
+- **Swift Package Manager only.** The SDK is no longer published to CocoaPods.
+- **`JWEProvider` is now `@MainActor`.** `provideJWE()` and `willRequestJWE(completion:)` are now called on the main thread. In Swift 5 mode, a type that conforms in its own declaration is inferred as main-actor, which can cause compiler warnings. This only matters for secured authentication.
+- `chatboxDidOpen()` and `chatboxDidClose()` of `ChatboxControllerDelegate` now have a default implementation that does nothing: implement only the ones you need.
+
 # 3.2.0 (Jonchée)
 
 ### Release date 2026/09/10
@@ -5,15 +26,14 @@
 **Features**
 
 - **Add-To-Cart**. The Add-To-Cart feature allows visitors to add a product directly to their cart from a conversation with the Assistant. Its goal: to simplify the shopping experience without leaving the chat, by reducing frictions linked to traditional navigation.
-
   - The Assistant recommends products to the visitor.
-
+  
   - The visitor clicks on "Add to cart" without leaving the conversation.
-
+  
   - The product is immediately added to the cart on your e-commerce website.
-
+  
   - A confirmation message is displayed in the conversation.
-
+  
 - **Scroll-to-bottom button**. When the conversation is not scrolled to bottom, a button appears to quickly reach the bottom of the conversation.
 - **Async APIs**. This version adds modern asynchronous APIs: existing methods that relies on a completion closure now have `async` counterparts. All existing APIs are still available so there is no breaking change.
 

@@ -224,7 +224,19 @@
 },
 "doc://com.iadvize.conversation.sdk/documentation/IAdvizeConversationSDK/ActivationStatus": {
   "abstract" : [
-
+    {
+      "text" : "The activation status of the SDK, read from ",
+      "type" : "text"
+    },
+    {
+      "identifier" : "doc:\/\/com.iadvize.conversation.sdk\/documentation\/IAdvizeConversationSDK\/IAdvizeSDK\/activationStatus",
+      "isActive" : true,
+      "type" : "reference"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
   ],
   "fragments" : [
     {
@@ -566,7 +578,19 @@
 },
 "doc://com.iadvize.conversation.sdk/documentation/IAdvizeConversationSDK/CustomData": {
   "abstract" : [
-
+    {
+      "text" : "The value of a visitor custom data, registered with ",
+      "type" : "text"
+    },
+    {
+      "identifier" : "doc:\/\/com.iadvize.conversation.sdk\/documentation\/IAdvizeConversationSDK\/VisitorController\/registerCustomData(customData:)",
+      "isActive" : true,
+      "type" : "reference"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
   ],
   "fragments" : [
     {
@@ -771,9 +795,49 @@
   "type" : "topic",
   "url" : "\/documentation\/iadvizeconversationsdk\/iadvizesdk"
 },
+"doc://com.iadvize.conversation.sdk/documentation/IAdvizeConversationSDK/IAdvizeSDK/activationStatus": {
+  "abstract" : [
+    {
+      "text" : "The activation status of the SDK.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "activationStatus"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:22IAdvizeConversationSDK16ActivationStatusO",
+      "text" : "ActivationStatus"
+    }
+  ],
+  "identifier" : "doc:\/\/com.iadvize.conversation.sdk\/documentation\/IAdvizeConversationSDK\/IAdvizeSDK\/activationStatus",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "activationStatus",
+  "type" : "topic",
+  "url" : "\/documentation\/iadvizeconversationsdk\/iadvizesdk\/activationstatus"
+},
 "doc://com.iadvize.conversation.sdk/documentation/IAdvizeConversationSDK/JWE": {
   "abstract" : [
-
+    {
+      "text" : "A JWE (encrypted JWT) identifying the visitor in secured authentication.",
+      "type" : "text"
+    }
   ],
   "fragments" : [
     {
@@ -804,7 +868,10 @@
 },
 "doc://com.iadvize.conversation.sdk/documentation/IAdvizeConversationSDK/JWEProvider": {
   "abstract" : [
-
+    {
+      "text" : "An object that provides the JWE identifying the visitor when the SDK uses secured authentication.",
+      "type" : "text"
+    }
   ],
   "fragments" : [
     {
@@ -1219,7 +1286,10 @@
 },
 "doc://com.iadvize.conversation.sdk/documentation/IAdvizeConversationSDK/VisitorController": {
   "abstract" : [
-
+    {
+      "text" : "The object that registers the visitor custom data.",
+      "type" : "text"
+    }
   ],
   "fragments" : [
     {
@@ -1247,6 +1317,76 @@
   "title" : "VisitorController",
   "type" : "topic",
   "url" : "\/documentation\/iadvizeconversationsdk\/visitorcontroller"
+},
+"doc://com.iadvize.conversation.sdk/documentation/IAdvizeConversationSDK/VisitorController/registerCustomData(customData:)": {
+  "abstract" : [
+    {
+      "text" : "Register custom data for the conversation of the visitor.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "registerCustomData"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "customData"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : " : "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:22IAdvizeConversationSDK10CustomDataO",
+      "text" : "CustomData"
+    },
+    {
+      "kind" : "text",
+      "text" : "]) "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    }
+  ],
+  "identifier" : "doc:\/\/com.iadvize.conversation.sdk\/documentation\/IAdvizeConversationSDK\/VisitorController\/registerCustomData(customData:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "registerCustomData(customData:)",
+  "type" : "topic",
+  "url" : "\/documentation\/iadvizeconversationsdk\/visitorcontroller\/registercustomdata(customdata:)"
 }
 }, 
 "variantOverrides":[

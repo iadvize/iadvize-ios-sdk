@@ -87,6 +87,26 @@
               "kind" : "typeIdentifier",
               "preciseIdentifier" : "s:22IAdvizeConversationSDK17SDKLanguageOptionO",
               "text" : "SDKLanguageOption"
+            },
+            {
+              "kind" : "text",
+              "text" : " { "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "get"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "set"
+            },
+            {
+              "kind" : "text",
+              "text" : " }"
             }
           ]
         }

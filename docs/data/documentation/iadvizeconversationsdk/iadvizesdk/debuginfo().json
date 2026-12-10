@@ -27,6 +27,7 @@
   },
   "kind" : "symbol",
   "metadata" : {
+    "extendedModule" : "IAdvizeConversationSDK",
     "externalID" : "s:22IAdvizeConversationSDK0aC0C9debugInfoSSyF",
     "fragments" : [
       {

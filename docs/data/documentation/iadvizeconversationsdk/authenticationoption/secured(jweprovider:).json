@@ -272,7 +272,10 @@
 },
 "doc://com.iadvize.conversation.sdk/documentation/IAdvizeConversationSDK/JWEProvider": {
   "abstract" : [
-
+    {
+      "text" : "An object that provides the JWE identifying the visitor when the SDK uses secured authentication.",
+      "type" : "text"
+    }
   ],
   "fragments" : [
     {

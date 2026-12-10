@@ -71,6 +71,14 @@
               "text" : " "
             },
             {
+              "kind" : "attribute",
+              "text" : "nonisolated"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
               "kind" : "keyword",
               "text" : "class"
             },
@@ -102,8 +110,9 @@
               "type" : "text"
             },
             {
-              "code" : "shared",
-              "type" : "codeVoice"
+              "identifier" : "doc:\/\/com.iadvize.conversation.sdk\/documentation\/IAdvizeConversationSDK\/IAdvizeSDK\/shared",
+              "isActive" : true,
+              "type" : "reference"
             },
             {
               "text" : " instance.",
@@ -119,8 +128,9 @@
               "type" : "text"
             },
             {
-              "code" : "activate(projectId:authenticationOption:gdprOption:completion:)",
-              "type" : "codeVoice"
+              "identifier" : "doc:\/\/com.iadvize.conversation.sdk\/documentation\/IAdvizeConversationSDK\/IAdvizeSDK\/activate(projectId:authenticationOption:gdprOption:completion:)",
+              "isActive" : true,
+              "type" : "reference"
             },
             {
               "text" : ".",
@@ -157,8 +167,9 @@
                       "type" : "text"
                     },
                     {
-                      "code" : "targetingController",
-                      "type" : "codeVoice"
+                      "identifier" : "doc:\/\/com.iadvize.conversation.sdk\/documentation\/IAdvizeConversationSDK\/IAdvizeSDK\/targetingController",
+                      "isActive" : true,
+                      "type" : "reference"
                     },
                     {
                       "text" : " lets you control the targeting process.",
@@ -178,11 +189,12 @@
                       "type" : "text"
                     },
                     {
-                      "code" : "chatboxController",
-                      "type" : "codeVoice"
+                      "identifier" : "doc:\/\/com.iadvize.conversation.sdk\/documentation\/IAdvizeConversationSDK\/IAdvizeSDK\/chatboxController",
+                      "isActive" : true,
+                      "type" : "reference"
                     },
                     {
-                      "text" : " lets you to configure the chatbox and the chat button.",
+                      "text" : " lets you configure the chatbox and the chat button.",
                       "type" : "text"
                     }
                   ],
@@ -199,29 +211,9 @@
                       "type" : "text"
                     },
                     {
-                      "code" : "notificationController",
-                      "type" : "codeVoice"
-                    },
-                    {
-                      "text" : " lets you configure push notifications.",
-                      "type" : "text"
-                    }
-                  ],
-                  "type" : "paragraph"
-                }
-              ]
-            },
-            {
-              "content" : [
-                {
-                  "inlineContent" : [
-                    {
-                      "text" : "The ",
-                      "type" : "text"
-                    },
-                    {
-                      "code" : "conversationController",
-                      "type" : "codeVoice"
+                      "identifier" : "doc:\/\/com.iadvize.conversation.sdk\/documentation\/IAdvizeConversationSDK\/IAdvizeSDK\/conversationController",
+                      "isActive" : true,
+                      "type" : "reference"
                     },
                     {
                       "text" : " lets you monitor the ongoing conversation.",
@@ -241,11 +233,34 @@
                       "type" : "text"
                     },
                     {
-                      "code" : "transactionController",
-                      "type" : "codeVoice"
+                      "identifier" : "doc:\/\/com.iadvize.conversation.sdk\/documentation\/IAdvizeConversationSDK\/IAdvizeSDK\/transactionController",
+                      "isActive" : true,
+                      "type" : "reference"
                     },
                     {
                       "text" : " lets you register transactions.",
+                      "type" : "text"
+                    }
+                  ],
+                  "type" : "paragraph"
+                }
+              ]
+            },
+            {
+              "content" : [
+                {
+                  "inlineContent" : [
+                    {
+                      "text" : "The ",
+                      "type" : "text"
+                    },
+                    {
+                      "identifier" : "doc:\/\/com.iadvize.conversation.sdk\/documentation\/IAdvizeConversationSDK\/IAdvizeSDK\/notificationController",
+                      "isActive" : true,
+                      "type" : "reference"
+                    },
+                    {
+                      "text" : " lets you configure push notifications.",
                       "type" : "text"
                     }
                   ],
@@ -276,7 +291,9 @@
         "doc:\/\/com.iadvize.conversation.sdk\/s28CustomDebugStringConvertibleP",
         "doc:\/\/com.iadvize.conversation.sdk\/s23CustomStringConvertibleP",
         "doc:\/\/com.iadvize.conversation.sdk\/SQ",
-        "doc:\/\/com.iadvize.conversation.sdk\/SH"
+        "doc:\/\/com.iadvize.conversation.sdk\/SH",
+        "doc:\/\/com.iadvize.conversation.sdk\/s8SendableP",
+        "doc:\/\/com.iadvize.conversation.sdk\/s16SendableMetatypeP"
       ],
       "kind" : "relationships",
       "title" : "Conforms To",
@@ -302,6 +319,14 @@
     }
   ],
   "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/com.iadvize.conversation.sdk\/documentation\/IAdvizeConversationSDK\/IAdvizeSDK\/init()"
+      ],
+      "title" : "Initializers"
+    },
     {
       "anchor" : "Instance-Properties",
       "generated" : true,
@@ -664,7 +689,10 @@
 },
 "doc://com.iadvize.conversation.sdk/documentation/IAdvizeConversationSDK/IAdvizeSDK/activationStatus": {
   "abstract" : [
-
+    {
+      "text" : "The activation status of the SDK.",
+      "type" : "text"
+    }
   ],
   "fragments" : [
     {
@@ -706,7 +734,7 @@
   "fragments" : [
     {
       "kind" : "keyword",
-      "text" : "var"
+      "text" : "let"
     },
     {
       "kind" : "text",
@@ -743,7 +771,7 @@
   "fragments" : [
     {
       "kind" : "keyword",
-      "text" : "var"
+      "text" : "let"
     },
     {
       "kind" : "text",
@@ -815,11 +843,26 @@
   "type" : "topic",
   "url" : "\/documentation\/iadvizeconversationsdk\/iadvizesdk\/debuginfo()"
 },
-"doc://com.iadvize.conversation.sdk/documentation/IAdvizeConversationSDK/IAdvizeSDK/init": {
+"doc://com.iadvize.conversation.sdk/documentation/IAdvizeConversationSDK/IAdvizeSDK/init()": {
   "abstract" : [
-
+    {
+      "text" : "Create an SDK storing its data in the keychain of the device.",
+      "type" : "text"
+    }
   ],
   "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "()"
+    }
+  ],
+  "identifier" : "doc:\/\/com.iadvize.conversation.sdk\/documentation\/IAdvizeConversationSDK\/IAdvizeSDK\/init()",
+  "kind" : "symbol",
+  "navigatorTitle" : [
     {
       "kind" : "text",
       "text" : "- "
@@ -829,12 +872,10 @@
       "text" : "init"
     }
   ],
-  "identifier" : "doc:\/\/com.iadvize.conversation.sdk\/documentation\/IAdvizeConversationSDK\/IAdvizeSDK\/init",
-  "kind" : "symbol",
   "role" : "symbol",
-  "title" : "init",
+  "title" : "init()",
   "type" : "topic",
-  "url" : "\/documentation\/iadvizeconversationsdk\/iadvizesdk\/init"
+  "url" : "\/documentation\/iadvizeconversationsdk\/iadvizesdk\/init()"
 },
 "doc://com.iadvize.conversation.sdk/documentation/IAdvizeConversationSDK/IAdvizeSDK/logLevel": {
   "abstract" : [
@@ -979,14 +1020,14 @@
 "doc://com.iadvize.conversation.sdk/documentation/IAdvizeConversationSDK/IAdvizeSDK/notificationController": {
   "abstract" : [
     {
-      "text" : "An object that allows to configure the push notifications.",
+      "text" : "An object that allows to configure push notifications.",
       "type" : "text"
     }
   ],
   "fragments" : [
     {
       "kind" : "keyword",
-      "text" : "var"
+      "text" : "let"
     },
     {
       "kind" : "text",
@@ -1069,14 +1110,22 @@
 "doc://com.iadvize.conversation.sdk/documentation/IAdvizeConversationSDK/IAdvizeSDK/targetingController": {
   "abstract" : [
     {
-      "text" : "An object that allows to configure and monitor the targeting process.",
+      "text" : "An object that controls the targeting process, i.e. the workflow leading to the display or not of the chat",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "button.",
       "type" : "text"
     }
   ],
   "fragments" : [
     {
       "kind" : "keyword",
-      "text" : "var"
+      "text" : "let"
     },
     {
       "kind" : "text",
@@ -1113,7 +1162,7 @@
   "fragments" : [
     {
       "kind" : "keyword",
-      "text" : "var"
+      "text" : "let"
     },
     {
       "kind" : "text",
@@ -1142,12 +1191,15 @@
 },
 "doc://com.iadvize.conversation.sdk/documentation/IAdvizeConversationSDK/IAdvizeSDK/visitorController": {
   "abstract" : [
-
+    {
+      "text" : "An object that allows to register visitor custom data.",
+      "type" : "text"
+    }
   ],
   "fragments" : [
     {
       "kind" : "keyword",
-      "text" : "var"
+      "text" : "let"
     },
     {
       "kind" : "text",
@@ -1218,6 +1270,11 @@
   "title" : "ObjectiveC.NSObjectProtocol",
   "type" : "unresolvable"
 },
+"doc://com.iadvize.conversation.sdk/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/com.iadvize.conversation.sdk\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
 "doc://com.iadvize.conversation.sdk/s23CustomStringConvertibleP": {
   "identifier" : "doc:\/\/com.iadvize.conversation.sdk\/s23CustomStringConvertibleP",
   "title" : "Swift.CustomStringConvertible",
@@ -1231,6 +1288,11 @@
 "doc://com.iadvize.conversation.sdk/s7CVarArgP": {
   "identifier" : "doc:\/\/com.iadvize.conversation.sdk\/s7CVarArgP",
   "title" : "Swift.CVarArg",
+  "type" : "unresolvable"
+},
+"doc://com.iadvize.conversation.sdk/s8SendableP": {
+  "identifier" : "doc:\/\/com.iadvize.conversation.sdk\/s8SendableP",
+  "title" : "Swift.Sendable",
   "type" : "unresolvable"
 }
 }, 
@@ -1290,7 +1352,7 @@
             "anchor" : "Instance-Methods",
             "generated" : true,
             "identifiers" : [
-              "doc:\/\/com.iadvize.conversation.sdk\/documentation\/IAdvizeConversationSDK\/IAdvizeSDK\/init"
+              "doc:\/\/com.iadvize.conversation.sdk\/documentation\/IAdvizeConversationSDK\/IAdvizeSDK\/init()"
             ],
             "title" : "Instance Methods"
           }
@@ -1379,6 +1441,25 @@
           {
             "kind" : "identifier",
             "text" : "IAdvizeSDK"
+          }
+        ]
+      },
+      {
+        "op" : "replace",
+        "path" : "\/references\/doc:~1~1com.iadvize.conversation.sdk~1documentation~1IAdvizeConversationSDK~1IAdvizeSDK~1init()\/title",
+        "value" : "init"
+      },
+      {
+        "op" : "replace",
+        "path" : "\/references\/doc:~1~1com.iadvize.conversation.sdk~1documentation~1IAdvizeConversationSDK~1IAdvizeSDK~1init()\/fragments",
+        "value" : [
+          {
+            "kind" : "text",
+            "text" : "- "
+          },
+          {
+            "kind" : "identifier",
+            "text" : "init"
           }
         ]
       }

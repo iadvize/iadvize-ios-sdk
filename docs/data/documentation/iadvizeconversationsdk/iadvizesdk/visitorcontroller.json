@@ -1,4 +1,10 @@
 {
+  "abstract" : [
+    {
+      "text" : "An object that allows to register visitor custom data.",
+      "type" : "text"
+    }
+  ],
   "hierarchy" : {
     "paths" : [
       [
@@ -17,7 +23,7 @@
     "fragments" : [
       {
         "kind" : "keyword",
-        "text" : "var"
+        "text" : "let"
       },
       {
         "kind" : "text",
@@ -62,15 +68,7 @@
           "tokens" : [
             {
               "kind" : "keyword",
-              "text" : "lazy"
-            },
-            {
-              "kind" : "text",
-              "text" : " "
-            },
-            {
-              "kind" : "keyword",
-              "text" : "var"
+              "text" : "let"
             },
             {
               "kind" : "text",
@@ -89,26 +87,6 @@
               "kind" : "typeIdentifier",
               "preciseIdentifier" : "c:@M@IAdvizeConversationSDK@objc(cs)VisitorController",
               "text" : "VisitorController"
-            },
-            {
-              "kind" : "text",
-              "text" : " { "
-            },
-            {
-              "kind" : "keyword",
-              "text" : "get"
-            },
-            {
-              "kind" : "text",
-              "text" : " "
-            },
-            {
-              "kind" : "keyword",
-              "text" : "set"
-            },
-            {
-              "kind" : "text",
-              "text" : " }"
             }
           ]
         }
@@ -201,12 +179,15 @@
 },
 "doc://com.iadvize.conversation.sdk/documentation/IAdvizeConversationSDK/IAdvizeSDK/visitorController": {
   "abstract" : [
-
+    {
+      "text" : "An object that allows to register visitor custom data.",
+      "type" : "text"
+    }
   ],
   "fragments" : [
     {
       "kind" : "keyword",
-      "text" : "var"
+      "text" : "let"
     },
     {
       "kind" : "text",
@@ -235,7 +216,10 @@
 },
 "doc://com.iadvize.conversation.sdk/documentation/IAdvizeConversationSDK/VisitorController": {
   "abstract" : [
-
+    {
+      "text" : "The object that registers the visitor custom data.",
+      "type" : "text"
+    }
   ],
   "fragments" : [
     {

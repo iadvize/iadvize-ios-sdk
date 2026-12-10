@@ -1,15 +1,7 @@
 {
   "abstract" : [
     {
-      "text" : "Set the chat button (the default one) position. Use this method if you use the iAdvize",
-      "type" : "text"
-    },
-    {
-      "text" : " ",
-      "type" : "text"
-    },
-    {
-      "text" : "default chat button by setting the ",
+      "text" : "Set the position of the default chat button, displayed when ",
       "type" : "text"
     },
     {
@@ -17,7 +9,7 @@
       "type" : "codeVoice"
     },
     {
-      "text" : " to ",
+      "text" : " is ",
       "type" : "text"
     },
     {
@@ -195,15 +187,7 @@
             {
               "inlineContent" : [
                 {
-                  "text" : "Left margin between the left edge of the chat button view and the trailing",
-                  "type" : "text"
-                },
-                {
-                  "text" : " ",
-                  "type" : "text"
-                },
-                {
-                  "text" : "edge of its container view (default = main window). Increase it to move the button left.",
+                  "text" : "The distance between the leading edge of the safe area and the button, in points.",
                   "type" : "text"
                 }
               ],
@@ -217,15 +201,7 @@
             {
               "inlineContent" : [
                 {
-                  "text" : "Bottom margin between the bottom edge of the chat button view and the",
-                  "type" : "text"
-                },
-                {
-                  "text" : " ",
-                  "type" : "text"
-                },
-                {
-                  "text" : "bottom edge of its container view (default = main window). Increase it to move the button up.",
+                  "text" : "The distance between the bottom edge of the safe area and the button, in points.",
                   "type" : "text"
                 }
               ],
@@ -247,7 +223,7 @@
         {
           "inlineContent" : [
             {
-              "text" : "We use autolayout constraints to place the chat button in the designated view (the main",
+              "text" : "The button is placed from the leading and bottom edges of the safe area, 16 points from each by default.",
               "type" : "text"
             },
             {
@@ -255,66 +231,35 @@
               "type" : "text"
             },
             {
-              "text" : "window by default) and to move it.",
+              "text" : "Increasing ",
+              "type" : "text"
+            },
+            {
+              "code" : "leftMargin",
+              "type" : "codeVoice"
+            },
+            {
+              "text" : " moves the button away from the leading edge (to the right in left-to-right layouts), and",
+              "type" : "text"
+            },
+            {
+              "text" : " ",
+              "type" : "text"
+            },
+            {
+              "text" : "increasing ",
+              "type" : "text"
+            },
+            {
+              "code" : "bottomMargin",
+              "type" : "codeVoice"
+            },
+            {
+              "text" : " moves it up. A visible button moves immediately.",
               "type" : "text"
             }
           ],
           "type" : "paragraph"
-        },
-        {
-          "inlineContent" : [
-            {
-              "text" : "The default chat button is aligned to the bottom-left of the screen with a default",
-              "type" : "text"
-            },
-            {
-              "text" : " ",
-              "type" : "text"
-            },
-            {
-              "text" : "margin to (left: 10, bottom: 10). Increasing the bottom margin value will move the chat",
-              "type" : "text"
-            },
-            {
-              "text" : " ",
-              "type" : "text"
-            },
-            {
-              "text" : "button up and increasing the left margin value will move the chat button left.",
-              "type" : "text"
-            }
-          ],
-          "type" : "paragraph"
-        },
-        {
-          "code" : [
-            "            Container view (default = main window)",
-            "               +----------------------------------+",
-            "               |                                  |",
-            "               |                                  |",
-            "               |                                  |",
-            "               |                                  |",
-            "               |                                  |",
-            "               |                                  |",
-            "               |                                  |",
-            "               |                                  |",
-            "               |                                  |",
-            "               |                                  |",
-            "               |                                  |",
-            "               |                                  |",
-            "               |                                  |",
-            "               |                                  |",
-            "               |         notificationButton       |",
-            "      leftMargin = 16   +----+                    |",
-            "               <------> |    |                    |",
-            "               |        |    |                    |",
-            "               |        +--^-+                    |",
-            "               |            |                     |",
-            "               |            | bottomMargin = 16   |",
-            "               +------------v---------------------+"
-          ],
-          "syntax" : null,
-          "type" : "codeListing"
         }
       ],
       "kind" : "content"
@@ -406,15 +351,7 @@
 "doc://com.iadvize.conversation.sdk/documentation/IAdvizeConversationSDK/ChatboxController/setFloatingButtonPosition(leftMargin:bottomMargin:)": {
   "abstract" : [
     {
-      "text" : "Set the chat button (the default one) position. Use this method if you use the iAdvize",
-      "type" : "text"
-    },
-    {
-      "text" : " ",
-      "type" : "text"
-    },
-    {
-      "text" : "default chat button by setting the ",
+      "text" : "Set the position of the default chat button, displayed when ",
       "type" : "text"
     },
     {
@@ -422,7 +359,7 @@
       "type" : "codeVoice"
     },
     {
-      "text" : " to ",
+      "text" : " is ",
       "type" : "text"
     },
     {
